@@ -1,0 +1,45 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Environment / local config
+.env
+.env.*
+!.env.example
+
+# VS Code / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime outputs for this project
+generated/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
